@@ -1,0 +1,11 @@
+{
+  "name": "deepseek-mcp-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Minimal DeepSeek MCP server for Claude integration",
+  "main": "deepseek-mcp-server.js",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "openai": "^4.0.0"
+  }
+}

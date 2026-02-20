@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "gemini": {
+      "command": "node",
+      "args": [
+        "/path/to/your/gemini-mcp/index.js"
+      ],
+      "env": {
+        "GOOGLE_API_KEY": "your-google-api-key-here"
+      }
+    },
+    "deepseek": {
+      "command": "node",
+      "args": [
+        "/path/to/your/deepseek-mcp/index.js"
+      ],
+      "env": {
+        "DEEPSEEK_API_KEY": "your-deepseek-api-key-here"
+      }
+    }
+  }
+}
